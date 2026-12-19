@@ -4,8 +4,8 @@
 - name: Set variables for Oversight
   ansible.builtin.set_fact:
     app_name: 'OverSight Installer'
-    app_url: https://github.com/objective-see/OverSight/releases/download/v2.0.1/OverSight_2.0.1.zip
-    app_checksum: 'sha256:e19d4da26aeba29343d3bdc33643c03b925ed29a13bc71eae46c5999b654b843'
+    app_url: https://github.com/objective-see/OverSight/releases/download/v2.4.0/OverSight_2.4.0.zip
+    app_checksum: 'sha256:2352214830d0c6c827b8e010d8dea59351dcba15019683a6e4686119174b99b9'
 
 - name: Download {{ app_name }}
   ansible.builtin.get_url:
