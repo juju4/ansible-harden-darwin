@@ -4,8 +4,8 @@
 - name: Set variables for Ransomwhere
   ansible.builtin.set_fact:
     app_name: RansomWhere
-    app_url: https://bitbucket.org/objective-see/deploy/downloads/RansomWhere_1.2.5.zip
-    app_checksum: 'sha256:091a61bb99f5fe73944cda2b6ad26efb6d7ffaf8ddd391d237b82afb10b46a67'
+    app_url: https://github.com/objective-see/RansomWhere/releases/download/v2.2.0/RansomWhere_2.2.0.zip
+    app_checksum: 'sha256:982b0b9c3027947e0aaca16d7936fe3e6639ddabe8fafe979c50c7d8c4302af1'
 
 - name: Download {{ app_name }}
   ansible.builtin.get_url:
