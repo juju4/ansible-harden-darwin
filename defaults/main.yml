@@ -92,7 +92,7 @@ harden_darwin_ransomwhere: false
 harden_darwin_oversight: true
 harden_darwin_blockblock: true
 harden_darwin_knockknock: true
-harden_darwin_dnd: true
+harden_darwin_dnd: false
 harden_darwin_fixmacosleak: false
 
 ## Audit Tools
