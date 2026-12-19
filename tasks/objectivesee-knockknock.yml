@@ -3,8 +3,8 @@
 - name: Set variables for KnockKnock
   ansible.builtin.set_fact:
     app_name: KnockKnock
-    app_url: https://github.com/objective-see/KnockKnock/releases/download/v2.3.0/KnockKnock_2.3.0.zip
-    app_checksum: 'sha256:140f5f3c6d02541bed685810cb4c6916231fe2385ad749dd4856e7c9f2dcd05c'
+    app_url: https://github.com/objective-see/KnockKnock/releases/download/v4.1.0/KnockKnock_4.1.0.zip
+    app_checksum: 'sha256:98eae6cda5a7e122e6c7e68622617c00d6533a909f505f002c93dd90941a3f9e'
 
 - name: Download {{ app_name }}
   ansible.builtin.get_url:
