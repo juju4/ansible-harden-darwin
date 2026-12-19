@@ -5,8 +5,8 @@
 - name: Set variables for DoNotDisturb
   ansible.builtin.set_fact:
     app_name: Do Not Disturb
-    app_url: https://bitbucket.org/objective-see/deploy/downloads/DoNotDisturb_1.3.0.zip
-    app_checksum: 'sha1:15037CC79AFE797EFFA3506914243E5DE8F71C68'
+    app_url: https://github.com/objective-see/DoNotDisturb/releases/download/v2.1.0/DoNotDisturb_2.1.0.zip
+    app_checksum: 'sha256:af4a0e55d20ff5a28b5c91a9517f70bdba77c182174c24a93d234347e2885da1'
 
 - name: Download {{ app_name }}
   ansible.builtin.get_url:
